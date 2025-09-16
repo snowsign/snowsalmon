@@ -1,0 +1,2 @@
+accessWidener v2 named
+accessible method net/minecraft/item/consume/ConsumeEffect$Type register (Ljava/lang/String;Lcom/mojang/serialization/MapCodec;Lnet/minecraft/network/codec/PacketCodec;)Lnet/minecraft/item/consume/ConsumeEffect$Type;
